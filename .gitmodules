@@ -7,3 +7,7 @@
 [submodule "lab3/utest.h"]
 	path = lab3/utest.h
 	url = https://github.com/sheredom/utest.h
+[submodule "FinalProject"]
+	path = FinalProject
+	url = https://github.com/comp590-fall26-csuci/damage-calc
+	branch = FinalProject
